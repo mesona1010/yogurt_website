@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>常見品牌與品項介紹 | 優格小百科</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Noto Sans TC", sans-serif;
+      line-height: 1.6;
+      background-color: #fff0f5;
+      color: #333;
+      padding: 0 1rem;
+    }
+
+    header {
+      background-color: #ffb6c1;
+      padding: 1rem 0;
+      text-align: center;
+      color: white;
+    }
+
+    .navbar {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 0.5rem;
+    }
+
+    .navbar li {
+      margin: 2rem;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .navbar a:hover {
+      color: #ffe4e1;
+    }
+
+    .hero {
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    .hero img {
+      border-radius: 1rem;
+      width: 70px;
+      height: 70px;
+      vertical-align: bottom;
+    }
+
+    .hero h2 {
+      color: #d87093;
+      margin-top: 1rem;
+      font-size: 30px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 1rem auto;
+      font-size: 1.2rem;
+    }
+
+    .features {
+      background-color: #f0f8ff;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .features h2 {
+      color: #4682b4;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .features ul {
+      list-style: none;
+      padding-left: 1rem;
+    }
+
+    .features li {
+      margin: 0.5rem 0;
+      position: relative;
+      padding-left: 1.5rem;
+      font-size: 1.25rem;
+      font-weight: bold;
+    }
+
+    .features li::before {
+      content: "\1F353";
+      position: absolute;
+      left: 0;
+    }
+
+    .second-image {
+      width: 150px;
+      height: 150px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .my-table {
+      width: 100%;
+      table-layout: fixed;
+      margin: 1rem auto;
+      border-collapse: collapse;
+      background-color: #fff;
+    }
+
+    .my-table td, .my-table th {
+      padding: 10px;
+      text-align: center;
+      vertical-align: top;
+      border: 1px solid #ccc;
+      word-break: break-word;
+    }
+
+    .my-table tr:nth-child(4) td {
+      text-align: left;
+    }
+
+    .external {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .external a {
+      color: #ff69b4;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .external a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem 0;
+      background-color: #ffb6c1;
+      color: white;
+      margin-top: 2rem;
+      border-radius: 1rem 1rem 0 0;
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .features ul {
+        padding-left: 0.5rem;
+      }
+
+      .hero h2,
+      .features h3 {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>優格小百科</h1>
+    <nav>
+      <ul class="navbar">
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="benefits.html">健康功效</a></li>
+        <li><a href="difference.html">希臘 or 希臘式優格</a></li>
+        <li><a href="brands.html">常見品牌與品項介紹</a></li>
+        <li><a href="quiz.html">測驗你是哪一種優格</a></li>
+        <li><a href="contact.html">留言給我們</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2><img src="image/strawberry.png" alt="strawberry.png">常見品牌與品項介紹<img src="image/strawberry.png" alt="strawberry.png"></h2>
+      <p><b>市面上的優格琳瑯滿目，該怎麼選擇自己喜歡的口味呢？我們整理了幾個常見品牌和品項供你參考！</b></p>
+    </section>
+
+    <div style="text-align:center;">
+      <img src="image/logo.png" alt="LOGO圖片" style="max-width:70%; height:auto;">
+    </div>
+
+    <section class="features">
+      <h2>常見品牌和品項</h2>
+
+      <table class="my-table">
+        <tr>
+          <td>福樂希臘式優格</td>
+          <td>直立希臘式優格</td>
+        </tr>
+        <tr>
+          <td><img src="image/fulove original.png" class="second-image"></td>
+          <td><img src="image/striaghtyogurtoutside.png" class="second-image"></td>
+        </tr>
+        <tr>
+          <td><u>優質乳源，營養豐富，奶香濃郁</u></td>
+          <td><u>無香料、無色素、無加糖</u></td>
+        </tr>
+        <tr>
+           <td>優點：便宜，是熱銷款<br>缺點：雖然標榜無加糖，卻還是有加如麥芽糖、鮮奶油等，不建議飲控人士</td>
+          <td>優點：超便宜，超商熱銷款，適合初接觸優格的人<br>缺點：加了更多添加物，熱量爆表更不建議</td>
+        </tr>
+      </table>
+
+      <table class="my-table">
+        <tr>
+          <td>光泉鮮奶優酪</td>
+          <td>福樂鮮奶優格</td>
+          <td>YOIIS鮮奶優格</td>
+        </tr>
+        <tr>
+          <td><img src="image/lightmilk.png" class="second-image"></td>
+          <td><img src="image/fulove milk.png"class="second-image"></td>
+          <td><img src="image/yoiis.png"class="second-image"></td>    
+        </tr>
+        <tr>
+          <td><u>奶味適中，不酸澀</u></td>      
+          <td><u>100%鮮乳發酵，口感細膩</u></td>
+          <td><u>優格酸味較凸顯，口感較扎實</u></td>
+        </tr>
+        <tr>
+          <td>優點：無太強烈的酸味或奶味，適合初接觸無糖優格者<br>缺點：口味平平，質地沒有綢緞感</td>
+          <td>優點：奶味濃郁，每口皆有奶香留存<br>缺點：有點太水，奶腥味重，不喜歡奶味的人不建議購買</td>
+          <td>優點：熱量低，無添加額外果糖<br>缺點：酸味明顯，加點水果或麥片更具風味</td>
+      </table> 
+
+      <table class="my-table">  
+        <tr>        
+          <td>自然零無糖優格</td>  
+          <td>超能蛋白無糖優格</td> 
+          <td>馬修優格</td>    
+        </tr>     
+        <tr>      
+          <td><img src="image/naturezero.png" class="second-image"></td>   
+          <td><img src="image/protein.png"  class="second-image"></td>
+          <td><img src="image/matthew.png"  class="second-image"></td> 
+        </tr>
+        <tr>
+          <td><u>香味十足，口感濃烈</u></td>      
+          <td><u>口感相當扎實，含豐富蛋白質</u></td>
+          <td><u>組織細嫩、乳香醇厚，清爽不酸澀</u></td>
+        </tr>
+        <tr>
+          <td>優點：優格香氣非常濃厚<br>缺點：有點太甜</td>
+          <td>優點：有10克蛋白質，但吃起來卻不會有蛋白質的臭味，是健身人士的首選<br>缺點：塊狀明顯，可能會不習慣</td>
+          <td>優點：使用最頂級的鮮奶、最高規格的技術製成，健康天然<br>缺點：價位高</td>
+        </tr>
+      </table>
+
+      <table class="my-table">
+        <tr>
+          <td>植物の優鮮美橘瓣優格</td>
+          <td>福樂Q果優格</td>
+          <td>莓果穀物脆片優格</td> 
+        </tr>
+        <tr>
+          <td style="text-algin:center;">   
+            <img src="image/orange.png"class="second-image">
+          </td>
+          <td style="text-algin:center;">
+            <img src="image/jelly.png"class="second-image">
+          </td>
+          <td style="text-algin:center;">
+            <img src="image/scripyberry.png"class="second-image">
+          </td>
+        </tr>
+        <tr>
+          <td><u>有橘子的真實果粒，香甜可口</u></td>      
+          <td><u>雙Q果香，輕盈滑順優酪感</u></td>
+          <td><u>搭配莓果乾及脆片，美味再提升</u></td>
+        </tr>
+        <tr>
+          <td>優點：點心最佳首選，香味濃烈，酸甜可口<br>缺點：物價上漲，果實變少<br></td>
+          <td>優點：除了蒟蒻，還有寒天脆脆的口感<br>缺點：對於不吃甜食的人來說可能太甜</td>
+          <td>優點：對不習慣無糖優格的人來說非常適合，莓果的甜可以增添風味<br>缺點:暫無</td>
+        </tr>
+      </table>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 優格小百科 | 製作小組：辛曉晶、鄧慧萱、王穎萱、賴妍竹</p>
+  </footer>
+
+</body>
+</html>

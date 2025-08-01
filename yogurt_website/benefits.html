@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>健康功效 | 優格小百科</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Noto Sans TC", sans-serif;
+      line-height: 1.6;
+      background-color: #fff0f5;
+      color: #333;
+      padding: 0 1rem;
+    }
+
+    header {
+      background-color: #ffb6c1;
+      padding: 1rem 0;
+      text-align: center;
+      color: white;
+    }
+
+    .navbar {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 0.5rem;
+    }
+
+    .navbar li {
+      margin: 0 1rem;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .navbar a:hover {
+      color: #ffe4e1;
+    }
+
+    .hero {
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    .hero img {
+      border-radius: 1rem;
+      max-width: 50%;
+      height: 70px;
+      vertical-align: bottom;
+    }
+
+    .hero h2 {
+      color: #d87093;
+      margin-top: 1rem;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 1rem auto;
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .features {
+      background-color: #f0f8ff;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .features h3 {
+      color: #4682b4;
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .features ul {
+      list-style: none;
+      padding-left: 1rem;
+    }
+
+    .features li {
+      margin: 0.5rem 0;
+      position: relative;
+      padding-left: 1.5rem;
+      font-size: 1.125rem;
+    }
+
+    .features li::before {
+      content: "🍓";
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.2rem;
+    }
+
+    .external {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .external a {
+      color: #ff69b4;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+      margin-right: 20px;
+    }
+
+    .external a:hover {
+      text-decoration: underline;
+    }
+
+    .my-table {
+      margin: 2rem auto;          /* 上下外距 2rem，自動左右置中 */
+      border-collapse: collapse;  /* 合併邊框 */
+      width: fit-content;         /* 表格寬度剛好符合內容，可選 */
+    }
+
+    .center-title {
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem 0;
+      background-color: #ffb6c1;
+      color: white;
+      margin-top: 2rem;
+      border-radius: 1rem 1rem 0 0;
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .features ul {
+        padding-left: 0.5rem;
+      }
+
+      .hero h2,
+      .features h3 {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>優格小百科</h1>
+    <nav>
+      <ul class="navbar">
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="benefits.html">健康功效</a></li>
+        <li><a href="difference.html">希臘 or 希臘式優格</a></li>
+        <li><a href="brands.html">常見品牌與品項介紹</a></li>
+        <li><a href="quiz.html">測驗你是哪一種優酪乳</a></li>
+        <li><a href="contact.html">留言給我們</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2><img src="image/strawberry.png" alt="strawberry.png"> 吃優格的好處是什麼？ <img src="image/strawberry.png" alt="strawberry.png"></h2>
+      <p>一天一優格，如廁輕鬆沒煩惱!</p>
+    </section>
+
+    <section class="features">
+      <h3>五大健康功效</h3>
+      <ul>
+        <li>✔ 增加腸道內益菌，提升免疫力</li>
+        <li>✔ 有助於改善便秘、脹氣等腸胃問題</li>
+        <li>✔ 富含鈣質與蛋白質，強健骨骼與肌肉</li>
+        <li>✔ 優格中的乳糖在發酵過程中被分解，對乳糖不耐的人更適合</li>
+        <li>✔ 增加抑制食慾的激素，有助於控制食慾，進而幫助體重管理</li>
+      </ul>
+    </section>
+
+    <section class="external">
+      <h3>補充小知識</h3>
+      <p>
+        想更了解優格的健康功效嗎？推薦閱讀：
+        <br>
+        <a href="https://www.commonhealth.com.tw/article/90517" target="_blank">優格「加1物」能提升好菌存活，研究：1匙就夠</a>
+        <br>
+        <a href="https://udn.com/news/story/7266/8758509" target="_blank">健康主題館／吃優格益健康怎麼挑？你吃對了嗎？</a>
+        <br>
+        <a href="https://www.bettermilk.com.tw/blogs/aboutmilk/150964?srsltid=AfmBOornsaragtvxoHm_IHmG0o9-v_ExD2NU0MIM4Beof6vAxomM2DCw" target="_blank">無糖優格比較健康嗎？一篇認識無糖優格好處、熱量和營養成分</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 優格小百科 | 製作小組：辛曉晶、鄧慧萱、王穎萱、賴妍竹</p>
+  </footer>
+
+</body>
+</html>

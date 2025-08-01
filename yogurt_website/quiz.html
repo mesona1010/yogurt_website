@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>心理測驗 | 你是哪一種優格？</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Noto Sans TC", sans-serif;
+      background-color: #fff0f5;
+      color: #333;
+      padding: 1rem;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #ffb6c1;
+      padding: 1rem;
+      text-align: center;
+      color: white;
+      border-radius: 0.5rem;
+    }
+    .navbar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      list-style: none;
+      margin-top: 1rem;
+    }
+    .navbar li {
+      margin: 0 1rem;
+    }
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .quiz-container {
+      max-width: 600px;
+      margin: 2rem auto;
+      background-color: #fff;
+      padding: 2rem;
+      border-radius: 1rem;
+      box-shadow: 0 0 10px rgba(255,182,193,0.4);
+    }
+    .quiz-container h2 {
+      text-align: center;
+      color: #d87093;
+      margin-bottom: 1rem;
+    }
+    .question {
+      margin-bottom: 1.5rem;
+    }
+    .question p {
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    .question label {
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    #result {
+      display: none;
+      background-color: #fff0f5;
+      padding: 1rem;
+      margin-top: 2rem;
+      border-radius: 1rem;
+      text-align: center;
+    }
+    .note {
+      text-align: center;
+      color: #888;
+      margin-top: 1rem;
+      font-size: 0.9rem;
+    }
+    button {
+      display: block;
+      margin: 2rem auto 0;
+      padding: 0.8rem 1.5rem;
+      background-color: #ffb6c1;
+      border: none;
+      color: white;
+      font-size: 1rem;
+      border-radius: 1rem;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #ff69b4;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>優格小百科</h1>
+    <nav>
+      <ul class="navbar">
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="benefits.html">健康功效</a></li>
+        <li><a href="difference.html">希臘 or 希臘式優格</a></li>
+        <li><a href="brands.html">常見品牌與品項介紹</a></li>
+        <li><a href="quiz.html">測驗你是哪一種優格</a></li>
+        <li><a href="contact.html">留言給我們</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="quiz-container">
+      <h2>你是哪一種優格？</h2>
+      <form id="quizForm">
+        <div class="question">
+          <p>1. 參加聚會時，你通常是：</p>
+          <label><input type="radio" name="q1" value="A"> 活動策畫師，負責規劃流程</label>
+          <label><input type="radio" name="q1" value="B"> 氣氛製造機，笑聲不斷</label>
+          <label><input type="radio" name="q1" value="C"> 默默參與，不喜歡太吵</label>
+          <label><input type="radio" name="q1" value="D"> 照顧大家的小管家</label>
+          <label><input type="radio" name="q1" value="E"> 觀察者，靜靜聽別人說話</label>
+          <label><input type="radio" name="q1" value="F"> 陪伴型夥伴，溫暖安靜</label>
+        </div>
+
+        <div class="question">
+          <p>2. 面對壓力時，你會：</p>
+          <label><input type="radio" name="q2" value="A"> 立即行動，解決問題</label>
+          <label><input type="radio" name="q2" value="B"> 跟朋友分享，轉移注意力</label>
+          <label><input type="radio" name="q2" value="C"> 靜下來獨處</label>
+          <label><input type="radio" name="q2" value="D"> 照顧別人的心情</label>
+          <label><input type="radio" name="q2" value="E"> 分析利弊，制定計畫</label>
+          <label><input type="radio" name="q2" value="F"> 找個角落靜靜等待情緒過去</label>
+        </div>
+
+        <div class="question">
+          <p>3. 你最欣賞的人是：</p>
+          <label><input type="radio" name="q3" value="A"> 果斷、領導型的人</label>
+          <label><input type="radio" name="q3" value="B"> 樂觀、開朗的人</label>
+          <label><input type="radio" name="q3" value="C"> 踏實、不浮誇的人</label>
+          <label><input type="radio" name="q3" value="D"> 願意傾聽的人</label>
+          <label><input type="radio" name="q3" value="E"> 有想法、有原則的人</label>
+          <label><input type="radio" name="q3" value="F"> 富有同理心又不張揚的人</label>
+        </div>
+
+        <button type="button" onclick="showResult()">查看結果</button>
+      </form>
+
+<div id="result"></div>
+
+<div id="shareButtons" style="display: none; text-align: center; margin-top: 1.5rem;">
+  <button onclick="downloadResult()">📸 儲存成圖片</button>
+  <button onclick="copyLink()">🔗 複製本頁連結</button>
+</div>
+
+  </main>
+
+<script>
+function showResult() {
+  const form = document.forms['quizForm'];
+  const q1 = form.q1.value;
+  const q2 = form.q2.value;
+  const q3 = form.q3.value;
+
+  if (!q1 || !q2 || !q3) {
+    alert("請完成所有問題喔！");
+    return;
+  }
+
+  const score = { A: 0, B: 0, C: 0, D: 0, E: 0, F: 0 };
+  [q1, q2, q3].forEach(ans => score[ans]++);
+  const resultType = Object.keys(score).reduce((a, b) => score[a] > score[b] ? a : b);
+
+  const resultText = {
+    A: "💪 你是「希臘式優格」！果斷有效率，是實幹的行動派。",
+    B: "🇬🇷 你是「希臘優格」！活潑開朗，總能帶動氣氛。",
+    C: "🥛 你是「鮮奶優格」！沉穩踏實，是大家的靠山。",
+    D: "🍑 你是「水蜜桃優格」！貼心溫暖，總是替大家著想。",
+    E: "🌾 你是「燕麥優格」！理性分析，規劃清晰有條理。",
+    F: "🍓 你是「莓果優格」！感性細膩，溫柔安定的力量。"
+  };
+
+  const resultBox = document.getElementById("result");
+  resultBox.style.display = "block";
+  resultBox.innerText = resultText[resultType];
+
+  // 顯示分享按鈕
+  document.getElementById("shareButtons").style.display = "block";
+}
+
+function copyLink() {
+  const dummy = document.createElement("input");
+  dummy.value = window.location.href;
+  document.body.appendChild(dummy);
+  dummy.select();
+  document.execCommand("copy");
+  document.body.removeChild(dummy);
+  alert("已複製連結！可以邀請朋友一起來玩唷！");
+}
+
+function downloadResult() {
+  html2canvas(document.querySelector(".quiz-container")).then(canvas => {
+    const link = document.createElement("a");
+    link.download = "優格測驗結果.png";
+    link.href = canvas.toDataURL("image/png");
+    link.click();
+  });
+}
+</script>
+
+</body>
+</html>
